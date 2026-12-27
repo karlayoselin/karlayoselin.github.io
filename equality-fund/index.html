@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karla Martínez · Portfolio</title>
+<meta name="description" content="Writing, digital content and campaign samples by Karla Martínez.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A3FCF'/%3E%3Ccircle cx='23' cy='9' r='6' fill='%23D42E7B'/%3E%3Crect x='6' y='21' width='15' height='4' rx='2' fill='%23F8D95A'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FAF9F6,#111125);--ink:light-dark(#111125,#F4F4FA);--mute:light-dark(#44465A,#B9BBCC);--line:light-dark(#E4E2DA,#2A2C44);--card:light-dark(#fff,#1A1B33);--y:#F8D95A;--b:#1A3FCF;--m:#D42E7B;--g:#B2D458}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--b);color:#fff;padding:40px 0 34px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:var(--m);right:-90px;top:-110px;opacity:.9}
+header .wrap{position:relative;z-index:1}
+h1,h2,h3,.name{font-family:"Space Grotesk",Inter,sans-serif}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.eyebrow{font:600 14px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--y);margin:0 0 12px}
+h1{font-size:clamp(36px,6vw,56px);line-height:1.02;letter-spacing:-.02em;margin:0}
+.bar{width:72px;height:10px;border-radius:5px;background:var(--m);margin:16px 0}
+.name{font-weight:700;letter-spacing:.02em;margin:0}
+.role{color:#E6ECFF;margin:4px 0 0;max-width:60ch}
+.lang{display:flex;gap:6px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+button[aria-pressed=true]{background:var(--b);color:#fff;border-color:var(--b)}
+header button[aria-pressed=true]{background:var(--y);color:#111125;border-color:var(--y)}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0 8px;position:sticky;top:0;background:var(--bg);z-index:2}
+h2{font-size:clamp(24px,3vw,32px);margin:28px 0 6px;line-height:1.1}
+h2::before{content:"";display:block;width:64px;height:9px;border-radius:5px;background:var(--m);margin-bottom:12px}
+.sub{color:var(--mute);margin:0 0 16px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--card);border:1.5px solid var(--line);border-top:8px solid var(--c,var(--b));border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:2.057;object-fit:cover;display:block;border-bottom:1.5px solid var(--line);background:#fff}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta{font-size:13px;color:var(--mute);font-weight:600}
+.card h3{margin:0;font-size:17px;line-height:1.3}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.lg{display:inline-block;border:1.5px solid currentColor;border-radius:4px;padding:0 5px;font-size:11px;letter-spacing:.06em;line-height:1.5}
+.tag{align-self:flex-start;background:var(--c,var(--b));color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px}
+
+.card a{margin-top:auto;padding-top:8px;font-weight:600;color:inherit;text-decoration:underline;text-decoration-color:var(--m);text-decoration-thickness:3px;text-underline-offset:3px}
+.note{margin-top:auto;padding-top:8px;font-size:13px;color:var(--mute)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-bottom:24px}
+.links{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.links a{display:block;background:var(--card);border:1.5px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none}
+.links a:hover{border-color:var(--m)}
+.links a b{display:block;padding:12px 16px 0}.links a>span:last-child{display:block;color:var(--mute);font-size:14px;padding:2px 16px 14px}
+.links .feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border:2px solid var(--m);border-top:8px solid var(--m)}
+.links .feat>span.ft{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:26px 30px;color:var(--ink);font-size:16px}
+.feat .ft em{font:600 13px "Space Grotesk",sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--m)}
+.links .feat b{padding:0;font:700 clamp(22px,3vw,30px)/1.15 "Space Grotesk",sans-serif}
+.feat .ft span{display:block;color:var(--mute)}
+.links .feat .th{aspect-ratio:auto;min-height:100%}
+.feat{background:var(--card);border-radius:14px;overflow:hidden}
+.feat .bt{display:flex!important;flex-wrap:wrap;gap:8px;margin-top:6px}
+.feat .bt a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--m)}
+.feat .bt a.b1{background:var(--m);color:#fff}.feat .bt a.b2{color:var(--ink)}
+.feat .bt a:hover{filter:brightness(1.08)}
+@media(max-width:700px){.links .feat{grid-template-columns:1fr}}
+.th{display:block;position:relative;aspect-ratio:2.057;background:#111125}.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th i{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--m);box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.th i::after{content:"";position:absolute;left:22px;top:17px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
+footer{background:#111125;color:#fff;margin-top:48px;padding:28px 0}
+footer h2{color:#fff;margin:0}footer h2::before{background:var(--y)}
+[hidden]{display:none!important}
+.read{margin-top:auto;align-self:flex-start;background:var(--b);color:#fff;border-color:var(--b)}
+.card img{cursor:pointer}
+#rd{position:fixed;inset:0;z-index:10;background:rgba(17,17,37,.92);display:flex;flex-direction:column}
+#rd .hd{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 20px;background:#111125;color:#fff;border-bottom:4px solid var(--m)}
+#rd .hd b{font-size:16px}#rd .hd span{color:#bbb;font-size:13px;display:block}
+/* Amnistía style for campaign strategy */
+.card.amn{border-top:8px solid #FFFF00;background:#111;color:#fff;border-color:#111}
+.card.amn .tag{background:#FFFF00;color:#000}
+.card.amn h3{font:700 21px/1.15 Oswald,"Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.card.amn p,.card.amn .meta{color:#D6D6D6}
+.card.amn .read{background:#FFFF00;color:#000;border-color:#FFFF00}
+.doc.amn{border-top:0;padding-top:0;overflow:hidden}
+.doc img{display:block;width:100%;height:auto;border:1.5px solid var(--line);border-radius:6px;margin:8px 0}
+.doc.amn img{border-radius:0;border-color:#000}
+.doc.amn .dk,.doc.amn h1,.doc.amn .dm{max-width:none;background:#FFFF00;color:#000;margin:0 calc(-1*clamp(22px,5vw,56px));padding-left:clamp(22px,5vw,56px);padding-right:clamp(22px,5vw,56px)}
+.doc.amn .dk{padding-top:clamp(22px,4vw,40px);color:#000;font-family:Oswald,sans-serif;font-weight:500}
+.doc.amn h1{font:700 clamp(30px,5vw,46px)/1.05 Oswald,sans-serif;text-transform:uppercase}
+.doc.amn .dm{padding-top:10px;padding-bottom:22px;border:0;margin-bottom:30px;color:#222}
+.doc.amn h2{font:700 26px/1.1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.doc.amn h2::before{background:#FFFF00;height:10px;border-radius:0;box-shadow:0 0 0 1.5px #000}
+.doc.amn h3{font:700 19px/1.2 Oswald,sans-serif;text-transform:uppercase;color:inherit;background:#FFFF00;color:#000;display:inline-block;padding:2px 8px}
+.doc.amn li::marker{color:inherit}
+.doc.amn thead tr:first-child th{background:#000;color:#FFFF00;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.doc.amn a{text-decoration-color:#000}
+.doc.amn blockquote{border-left-color:#000}
+#rd .pages{overflow-y:auto;flex:1;padding:24px 16px 48px}
+.doc{max-width:780px;margin:0 auto;background:var(--card);color:var(--ink);border-radius:14px;padding:clamp(22px,5vw,56px);border-top:10px solid var(--b);font-size:17px;line-height:1.65}
+.doc .dk{font:600 13px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--m);margin:0 0 8px}
+.doc h1{font-size:clamp(26px,4vw,36px);line-height:1.12;margin:0}
+.doc .dm{color:var(--mute);font-size:14px;margin:10px 0 26px;padding-bottom:18px;border-bottom:1.5px solid var(--line)}
+.doc h2{font-size:23px;margin:34px 0 10px}.doc h2::before{width:48px;height:7px;margin-bottom:10px}
+.doc h3{font-size:19px;margin:26px 0 8px;color:light-dark(var(--b),#9DB1FF)}.doc h4{font-size:17px;margin:20px 0 6px}
+.doc p,.doc li{max-width:68ch}.doc ul,.doc ol{padding-left:1.4em}.doc li{margin:4px 0}.doc li::marker{color:var(--m);font-weight:700}
+.doc a{color:inherit;text-decoration-color:var(--m);text-decoration-thickness:2px;text-underline-offset:3px}
+.doc table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45;margin:14px 0 22px;display:block;overflow-x:auto}
+.doc th,.doc td{border:1.5px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;font-weight:400}
+.doc thead tr:first-child th{background:var(--b);color:#fff;font-weight:700}
+.doc td p,.doc th p{margin:0 0 6px}
+.doc hr{border:0;border-top:1.5px solid var(--line);margin:30px 0 14px}
+.doc blockquote{margin:0;border-left:4px solid var(--y);padding-left:14px}
+.nx{position:static;background:none;margin-top:40px;padding-top:20px;border-top:1.5px solid var(--line);display:flex;flex-direction:column;gap:8px}.nx span{font:600 13px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}.nx button{text-align:left;height:auto;padding:10px 18px;line-height:1.3}
+.doc.amn .nx button{background:#000;border-color:#000;color:#FFFF00}
+.doc .footnotes{font-size:14px;color:var(--mute)}
+#rd button{color:#fff}
+
+.alt{color:inherit!important;border-color:var(--b);margin:0 0 22px;min-height:44px}
+.doc.amn .alt{border-color:var(--ink)}
+header .role{font-size:18px}
+@media(max-width:600px){header::after{width:180px;height:180px;right:-70px;top:-90px}}
+.doc :lang(es) img{margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="eyebrow">Portfolio for Equality Fund</p>
+<h1>Karla Martínez</h1>
+<div class="bar"></div>
+<p class="role">I turn policy, budgets and research into stories, campaigns and digital content on gender justice and human rights.</p>
+</div></header>
+<main class="wrap">
+<div class="links" style="margin:28px 0 0"><div class="feat"><span class="th"><img src="img/v_plan.jpg" alt="Cover of Adolescent Girls in Crisis"></span><span class="ft"><em>Featured publication</em><b>Adolescent Girls in Crisis</b><span>Author: Karla Martínez · Plan International · 2024</span><span>How migration policies affect girls and young women in Ciudad Juárez, in their own words, with recommendations.</span><span class="bt"><a class="b1" href="https://plan-international.org/uploads/2024/05/EXEC-SUMMARY-Impact-of-Migration-Policies-in-Ciudad-Juarez-ENG.pdf" target="_blank" rel="noopener">Executive summary · English (PDF)</a><a class="b2" href="https://plan-international.org/uploads/sites/96/2024/04/Mujeres-Adolescentes-En-Crisis-%E2%80%93-Diagnostico-Completo-ESPANOL.pdf" target="_blank" rel="noopener">Full report · Spanish (PDF)</a></span></span></div></div>
+<nav id="nav" aria-label="Filter"></nav>
+<div id="out"></div>
+<section><h2>Videos</h2><div class="links" id="links"></div></section>
+</main>
+<div id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdt"><div class="hd"><div><b id="rdt"></b><span id="rdm"></span></div><button id="rdx">Close</button></div><div class="pages" id="rdp" tabindex="-1"></div></div>
+<footer><div class="wrap"><h2>Contact</h2><p style="margin:6px 0 0"><a href="mailto:karlayoselin@gmail.com" style="color:#fff;text-decoration-color:var(--y);text-decoration-thickness:2px;text-underline-offset:3px">karlayoselin@gmail.com</a> · Mexico City</p></div></footer>
+<script>
+{
+// Sections. Each card opens txt/<id>.html in the reader; es:1 means txt/<id>_es.html holds the Spanish original.
+const S=[
+ {k:"money",c:"var(--b)",t:"Feminist economics and public budgets",d:"Who benefits from the way money is allocated? Courses, campaigns and policy writing that ask that question."},
+ {k:"press",c:"var(--m)",t:"Press and digital content",d:"Articles, press work and an online platform for people who need clear information."},
+ {k:"strat",c:"#111",t:"Campaign strategy",d:"Narratives, messages and toolkits that teams in different countries can adapt."}
+];
+const C=[
+ {s:"money",id:"econ",o:"Oxfam Mexico",n:1,l:"EN",kind:"Read case",t:"Introduction to Feminist Economics",d:"An online course co-created with economist Mercedes D’Alessandro, with videos and illustrated booklets."},
+ {s:"money",id:"deuda",o:"Oxfam Mexico",n:1,l:"EN",kind:"Read case",t:"#SaldarLaDeuda: settle the debt",d:"A campaign and feminist concert that connected gender-responsive budgets with the fight against femicide."},
+ {s:"money",id:"g20",o:"Oxfam Mexico · 2019",n:4,l:"EN + ES",es:1,t:"Letter to Mexico’s G20 Sherpa",d:"Proposals for the Osaka Summit: public services, tax justice and labour standards with a gender lens."},
+ {s:"money",id:"cedaw",o:"Oxfam Mexico · 2018",n:13,l:"ES",only:1,t:"CEDAW submission",d:"Civil society input to Mexico’s 9th periodic report: gender-based violence, political participation and economic inequality, with a call for gender-responsive budgets."},
+ {s:"press",id:"epn",o:"Plumas Atómicas · 2014",n:3,l:"EN",t:"#EPNvsInternet, this is how the Internet could be censored in Mexico",d:"What a telecommunications bill would mean for free expression, privacy and access."},
+ {s:"press",id:"raza",o:"Oxfam Mexico · 2019",n:4,l:"EN + ES",es:1,t:"Press release: racism and inequality in Mexico",d:"Launch of the report “Por mi raza hablará la desigualdad”, with quotes written for the Executive Director."},
+ {s:"press",id:"info",o:"International Rescue Committee · 2020 to 2021",n:1,l:"EN",kind:"Read case",t:"InfoDigna: building an audience from zero",d:"A digital platform and online community for migrants, asylum seekers and refugees."},
+ {s:"strat",id:"alerta",o:"Amnesty International",n:4,l:"EN + ES",es:1,ab:1,t:"#AlertaColectiva",d:"Regional communications framework on protest and free expression: concept, narrative, audiences, channels and message guide."},
+ {s:"strat",id:"gt",o:"Amnesty International · 2024",n:3,l:"EN + ES",es:1,ab:1,t:"Action circular: The Entire System Against Us",d:"Creative concept, key messages, targets and actions against the criminalization of women justice operators in Guatemala."}
+];
+const L=[["https://www.youtube.com/watch?v=PMT1tC6RBS8","v_concert","Feminist concert","Oxfam Mexico · video"],["https://vimeo.com/346215784","v_pride","Pride 2019","Oxfam Mexico · video"],["https://www.youtube.com/watch?v=7az23_XhH9g","v_irc","Migration 2020","IRC · video"]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sec=c=>S.find(s=>s.k===c.s);
+let f="all",back=null;
+function draw(){
+ $("nav").innerHTML=[["all","All"],...S.map(s=>[s.k,s.t+" · "+C.filter(c=>c.s===s.k).length])].map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===f}">${esc(l)}</button>`).join("");
+ $("out").innerHTML=S.filter(s=>f==="all"||s.k===f).map(s=>`<section><h2>${esc(s.t)}</h2><p class="sub">${esc(s.d)}</p><div class="grid">${C.filter(c=>c.s===s.k).map(c=>`<article class="card${s.k==="strat"?" amn":""}" style="--c:${s.c}"><div class="body"><span class="meta">${esc(c.o)} · <span class="lg">${c.l}</span></span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><button class="read" data-d="${c.id}" aria-label="Read: ${esc(c.t)}">${c.kind||"Read document"} · ${c.n} min</button></div></article>`).join("")}</div></section>`).join("");
+}
+$("links").innerHTML=L.map(l=>`<a href="${l[0]}" target="_blank" rel="noopener"><span class="th"><img src="img/${l[1]}.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span><b>${esc(l[2])}</b><span>${esc(l[3])}</span></a>`).join("");
+function load(c,es){
+ const b=$("dbody");b.lang=es?"es":"en";b.textContent="Loading…";
+ fetch(`txt/${c.id}${es?"_es":""}.html`).then(r=>r.ok?r.text():Promise.reject()).then(h=>{
+  if($("dbody")!==b)return;b.innerHTML=h;for(const a of b.querySelectorAll("a")){a.target="_blank";a.rel="noopener"}
+ }).catch(()=>{b.textContent="The document could not be loaded."});
+}
+function openDoc(k,push){
+ const c=C.find(x=>x.id===k);if(!c)return;
+ if($("rd").hidden)back=document.activeElement;
+ $("rdt").textContent=c.t;$("rdm").textContent=c.o;
+ const n=C[(C.indexOf(c)+1)%C.length],en=c.only?"In Spanish":c.es?(c.ab?"Abridged English translation":"English translation"):"";
+ $("rdp").innerHTML=`<article class="doc${c.s==="strat"?" amn":""}"><p class="dk">${esc(sec(c).t)}</p><h1>${esc(c.t)}</h1><p class="dm"><span>${esc(c.o)}</span>${en?` · <span id="ver">${en}</span>`:""}</p>${c.es?'<button class="alt" id="alt">Read the Spanish original</button>':""}<div id="dbody"></div><nav class="nx" aria-label="Next"><span>Next</span><button class="read" id="nx">${esc(n.t)} →</button></nav></article>`;
+ let es=!!c.only;load(c,es);
+ if(c.es)$("alt").onclick=()=>{es=!es;$("alt").textContent=es?"Read in English":"Read the Spanish original";$("ver").textContent=es?"Spanish original":en;load(c,es)};
+ $("nx").onclick=()=>openDoc(n.id,true);
+ $("rd").hidden=false;$("rdp").scrollTop=0;document.body.style.overflow="hidden";$("rdx").focus();
+ if(push)location.hash="read-"+k;
+}
+function closeDoc(){
+ if($("rd").hidden)return;$("rd").hidden=true;document.body.style.overflow="";
+ if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+ if(back&&back.isConnected)back.focus();
+}
+const route=()=>{const m=location.hash.match(/^#read-(\w+)$/);m?openDoc(m[1],false):closeDoc()};
+$("out").addEventListener("click",e=>{const t=e.target.closest("[data-d]");if(t)openDoc(t.dataset.d,true)});
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;f=b.dataset.k;draw();$("nav").querySelector(`[data-k="${f}"]`).focus()});
+$("rdx").onclick=closeDoc;
+addEventListener("keydown",e=>{
+ if($("rd").hidden)return;
+ if(e.key==="Escape")closeDoc();
+ if(e.key==="Tab"){const q=[...$("rd").querySelectorAll("button,a[href]")],a=q[0],z=q[q.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+addEventListener("hashchange",route);
+draw();route();
+}
+</script>
+</body>
+</html>
