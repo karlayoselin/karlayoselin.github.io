@@ -1,153 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karla Martínez · Art and activism portfolio</title>
-<meta name="description" content="Campaigns, concerts and exhibitions where art and activism meet.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A3FCF'/%3E%3Ccircle cx='23' cy='9' r='6' fill='%23D42E7B'/%3E%3Crect x='6' y='21' width='15' height='4' rx='2' fill='%23F8D95A'/%3E%3C/svg%3E">
-<meta name="robots" content="noindex">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:12px}
-body{margin:0;background:#fff;color:#111;font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-img{display:block;width:100%;height:auto}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
-h2{font-size:clamp(32px,5vw,52px)}h3{font-size:19px;line-height:1.25}
-p{margin:0;max-width:62ch}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
-a:focus-visible{outline:3px solid #D42E7B;outline-offset:3px}
-section,header,footer{padding:clamp(40px,7vw,84px) 0}
-.w{max-width:1240px;margin:0 auto;padding:0 20px}
-.meta{font-size:15px;font-weight:600;margin-bottom:12px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
-.txt{display:grid;gap:16px}
-.role{border-top:2px solid currentColor;padding-top:14px}
-.go{font-weight:600;display:inline-block;padding:10px 0}
-.wall{display:grid;gap:12px}
-figure{margin:0}figcaption{font-size:14px;margin-top:8px}
-header{background:#000;color:#fff;padding-bottom:0}
-header .two{align-items:end}
-header .txt{padding-bottom:clamp(28px,5vw,64px)}
-h1{font-size:clamp(20px,2.4vw,26px)}
-.hw{max-width:560px}
-.hero{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr) minmax(0,.8fr);gap:10px;align-items:end}
-.hero img{aspect-ratio:9/16;object-fit:cover}
-.hero img:nth-child(2){aspect-ratio:900/1265}
-nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{padding:10px 0;font-size:16px}
-.yel{background:#FFEE00}.ora{background:#F9A857}.wallp{background:#0E2A3A;color:#fff}.pap{background:#EFE6EA}.blk{background:#0b0b0d;color:#f3f3f0}.mint{background:#C3D8D0}
-.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.span{grid-column:1/-1}
-.sq img{aspect-ratio:1;object-fit:cover}
-.under{margin-top:12px}
-canvas{display:block;width:100%;aspect-ratio:1;border-radius:50%}
-.axes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(28px,4vw,56px)}
-.axes div{border-top:2px solid #f3f3f0;padding-top:12px}.axes p{font-size:16px;margin-top:8px;color:#d3d3cd}
-.crowd{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.72fr) minmax(0,.66fr);gap:12px;margin-top:12px}.crowd img{height:100%;object-fit:cover}
-.vid{display:block;position:relative;margin-top:12px;color:#fff;text-decoration:none}.vid img{aspect-ratio:2.05;object-fit:cover}.vid span{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:14px;background:#D42E7B;padding:14px 22px;font:700 clamp(17px,2.2vw,24px) "Space Grotesk",sans-serif}.vid i{border:solid transparent;border-width:11px 0 11px 18px;border-left-color:#fff}
-.art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}.art div{border-top:2px solid #111;padding-top:12px}.art p{font-size:16px;margin-top:6px}
-footer{background:#000;color:#fff}
-.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:44px}.more img{aspect-ratio:2;object-fit:cover}.more a{text-decoration:none}.more b{display:block;margin-top:10px}
-@media(max-width:760px){.two,.crowd{grid-template-columns:minmax(0,1fr)}.axes,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.art{grid-template-columns:minmax(0,1fr)}.crowd figure:last-child{display:none}header .txt{padding-bottom:12px}}
-@media(max-width:420px){.axes,.more{grid-template-columns:minmax(0,1fr)}}
-</style>
-</head>
-<body>
-<header><div class="w two">
-<div class="txt">
-<img class="hw" src="img/title.png" alt="Portfolio">
-<h1>Karla Martínez</h1>
-<p>Campaigns, concerts and exhibitions where art and activism meet. Mexico City.</p>
-<nav aria-label="Projects"><a href="#alerta">#AlertaColectiva</a><a href="#deuda">#SaldarLaDeuda</a><a href="#breathe">Breathe</a><a href="#wall">Tear Down This Wall</a><a href="#amnesty">Art with Amnesty Mexico</a><a href="#guatemala">The Entire System Against Us</a></nav>
-</div>
-<div class="hero"><img src="img/three.jpg" alt="Amnesty poster on Ayotzinapa: portraits of the missing students form the number three"><img src="img/poster.jpg" alt="Poster of the feminist concert Saldar la Deuda, 22 November"><img src="img/hands.jpg" alt="Two raised hands held together inside the drawn hands of the campaign frame"></div>
-</div></header>
-
-<section class="yel" id="alerta"><div class="w">
-<div class="two">
-<div class="txt"><div><p class="meta">Amnesty International, Americas office</p><h2>#AlertaColectiva</h2></div>
-<p>A regional campaign on repression, protest and freedom of expression. The concept is to frame the protest: to look at action in the streets as a work of art that has left the museum. Two hands hold an empty frame around the people who protest.</p>
-<p>The tone is care. “What is the point of protesting if it’s not with you?”</p>
-<p class="role">My role: I built the campaign framework with Amnesty teams in seven countries. It covers concept, narrative, visual guidelines, message guide and distribution plan, so that each team could adapt it.</p></div>
-<img src="img/p28.jpg" alt="Protesters with flags and a painted banner, seen through the hands and frame of the campaign">
-</div>
-<div class="wall g4 sq under"><img src="img/hands.jpg" alt="Post: What is the point of protesting if it is not with you?"><img src="img/mask.jpg" alt="Post: a person wears a face mask that reads Where are they?"><img src="img/march.jpg" alt="Post: relatives of the Ayotzinapa students marching"><img src="img/pot.jpg" alt="Post: a person bangs a pot in protest"></div>
-<div class="wall g2 under"><img src="img/p18.jpg" alt="Set of black line icons of protest: megaphone, scarf, drum, placard"><img src="img/p19.jpg" alt="The same protest icons as coloured illustrations"></div>
-</div></section>
-
-<section class="ora" id="deuda"><div class="w">
-<div class="two">
-<img src="img/poster.jpg" alt="Concert poster: Saldar la Deuda, 22 November, with Audry Funk, Rebeca Lane and Panchita Peligro">
-<div class="txt"><div><p class="meta">Oxfam Mexico with feminist collectives, Guadalajara, 2019</p><h2>#SaldarLaDeuda</h2></div>
-<p>Jalisco had a gender violence alert in place, and the campaign demanded gender-responsive public budgets. We translated a technical policy demand into a public narrative: Mexico’s historic debt to women and girls.</p>
-<p>A free feminist concert with Audry Funk, Rebeca Lane and Panchita Peligro took that message to the street, with more than 450 people. The artists made it accessible through music.</p>
-<p class="role">My role: I helped develop the campaign and organized the concert.</p>
-<img src="img/demand.jpg" alt="Campaign graphic: We demand clear action against femicide">
-</div></div>
-<a class="vid" href="https://www.youtube.com/watch?v=PMT1tC6RBS8" target="_blank" rel="noopener"><img src="img/v_concert.jpg" alt="Still from the concert video: the audience films the stage"><span><i aria-hidden="true"></i>Watch the concert video</span></a>
-<div class="crowd"><figure><img src="img/crowd.jpg" alt="Crowd with raised arms at the concert at night"></figure><figure><img src="img/buttons.jpg" alt="Campaign buttons with the open mouth logo"></figure><figure><img src="img/sign.jpg" alt="A person signs a petition at the concert"></figure></div>
-</div></section>
-
-<section class="blk" id="breathe"><div class="w">
-<div class="two">
-<div class="txt"><div><p class="meta">Festival concept and plan for Ciudad Juárez, 2023, with Simbiosis</p><h2>Breathe (Respira)</h2></div>
-<p>Ciudad Juárez has lived through violence, disappearances, femicides and the pace of the maquilas. Migrant women, Indigenous communities and people with disabilities feel it in different ways. It is also a city that knows how to come together.</p>
-<p>The concept is a pause: an encounter with the senses, where people can stop, breathe and remember together. Artists from Mexico and the United Kingdom would share a concert with dance and sign language, and sound would become visible as patterns in water.</p>
-<p class="role">My role: producer. I planned the festival, invited the UK artists and led the funding proposal.</p></div>
-<figure><canvas id="cym" role="img" aria-label="Moving pattern of dots, like sand on a plate that vibrates with sound"></canvas><figcaption>Cymatics: sound frequencies draw patterns in water or sand. Illustration of the idea.</figcaption></figure>
-</div>
-<div class="axes">
-<div><h3>Connection with nature</h3><p>A smell workshop open to people with visual disabilities, plant care, and a Sensory Rally for children.</p></div>
-<div><h3>Sensorial experiences</h3><p>Concert, cymatics, contemporary dance and sign language interpretation.</p></div>
-<div><h3>Awakening of consciousness</h3><p>Meditation at sunrise, a cacao ceremony and a composting workshop.</p></div>
-<div><h3>Memory and solidarity</h3><p>The faces of missing people projected on the X, the city’s monument. Bicycles and a repair workshop for migrant women.</p></div>
-</div></div></section>
-
-<section class="wallp" id="wall"><div class="w two">
-<div class="txt"><div><p class="meta">Dresdner Sinfoniker with the support of Amnesty International Mexico, Tijuana, 3 June 2017</p><h2>Tear Down This Wall</h2></div></div>
-<div class="txt"><p>A free concert at the border wall in Playas de Tijuana, where musicians played the wall itself as an instrument. The German orchestra shared the day with percussionists from Mexico and the United States, a youth orchestra from Tijuana, Tijuana No!, Ceci Bastida and the Maya singer Sara Curruchich.</p>
-<p class="role">I worked on this initiative from Amnesty International Mexico.</p>
-<a class="go" href="https://dresdner-sinfoniker.de/tear-down-this-wall/?lang=en" target="_blank" rel="noopener">See the project on the orchestra’s site</a></div>
-</div></section>
-
-<section class="pap" id="amnesty"><div class="w">
-<div class="two"><div class="txt"><div><p class="meta">Amnesty International Mexico, 2015 to 2017</p><h2>Art with Amnesty Mexico</h2></div>
-<p>Campaigns on enforced disappearance, with posters in the style of street paste-ups. #NoEsNormal includes illustrations by Dr. Alderete.</p>
-<p class="role">My role: Campaigner and Communications Coordinator. I designed campaigns, coordinated activations and exhibitions, and worked with artists and their managers.</p></div>
-<div class="wall g3 sq"><img src="img/where.jpg" alt="Poster: Where are they? Portraits of the Ayotzinapa students"><img src="img/mil.jpg" alt="Poster: more than 32 thousand people missing, until we find them"><img src="img/forget.jpg" alt="Poster: We do not forget, with 43 portraits"><img src="img/desk.jpg" alt="Illustration: a student without a face beside an empty school desk"><img src="img/mother.jpg" alt="Illustration: a mother holds the hand of a child"><img src="img/ink.jpg" alt="Two figures in black ink that are disappearing"></div></div>
-<div class="art">
-<div><h3>El Tendedero</h3><p>I organized the activation in coordination with the artist Mónica Mayer.</p></div>
-<div><h3>Vivan las Mujeres</h3><p>Logistics and coordination of an exhibition against femicide, shown at the Tacubaya metro station.</p></div>
-<div><h3>Music and film</h3><p>Small concerts with Sofar Sounds, contact with artists’ managers for Art for Amnesty, and outreach for the film Ayotzinapa 26.</p></div>
-</div></div></section>
-
-<section class="mint" id="guatemala"><div class="w two">
-<img src="img/guatemala.jpg" alt="Poster: The Entire System Against Us. A large red hand holds a cage with women inside and a lit candle">
-<div class="txt"><div><p class="meta">Amnesty International, Guatemala, 2024</p><h2>The Entire System Against Us</h2></div>
-<p>A campaign with women justice operators who face criminalization for their work. The concept is a flame: every candle lit is an act of resistance against corruption and gender-based violence.</p>
-<p>The women helped decide how the campaign would portray them, and we reviewed the risks before publishing.</p>
-<p class="role">My role: campaign concept, narrative and action circular.</p></div>
-</div></section>
-
-<footer><div class="w">
-<div class="more"><a href="https://vimeo.com/346215784" target="_blank" rel="noopener"><img src="img/v_pride.jpg" alt="Pride march around the Angel of Independence in Mexico City"><b>Pride 2019, video</b>Oxfam Mexico contingent: call to march, safety protocols and coordination on the day.</a>
-<a href="https://karlayoselin.github.io/portafolio/" target="_blank" rel="noopener"><img src="img/course.jpg" alt="Still from the online course on feminist economics"><b>General portfolio</b>Advocacy, press, feminist economics course and more.</a></div>
-<h2>Contact</h2><p style="margin-top:14px"><a href="mailto:karlayoselin@gmail.com">karlayoselin@gmail.com</a></p>
-</div></footer>
-<script>
-{
-// Chladni figure: dots drift towards the still lines of a vibrating plate
-const c=document.getElementById('cym'),x=c.getContext('2d'),N=5200,S=720;c.width=c.height=S;
-const p=Array.from({length:N},()=>{const a=Math.random()*6.283,r=Math.sqrt(Math.random())*.98;return[r*Math.cos(a),r*Math.sin(a)]});
-const modes=[[3,5],[2,7],[4,6],[5,8],[3,8]];let m=0,t=0;
-const f=(u,v)=>{const[a,b]=modes[m],q=Math.PI/2;return Math.cos(a*q*u)*Math.cos(b*q*v)+Math.cos(b*q*u)*Math.cos(a*q*v)};
-const step=()=>{for(const d of p){const k=Math.abs(f(d[0],d[1]))*.035;d[0]+=(Math.random()-.5)*k*2;d[1]+=(Math.random()-.5)*k*2;if(d[0]**2+d[1]**2>.96){const a=Math.random()*6.283,r=Math.sqrt(Math.random())*.97;d[0]=r*Math.cos(a);d[1]=r*Math.sin(a)}}};
-const draw=()=>{x.fillStyle='#16161a';x.fillRect(0,0,S,S);x.fillStyle='#f3f3f0';for(const d of p)x.fillRect(S/2+d[0]*S/2,S/2+d[1]*S/2,2.2,2.2)};
-for(let i=0;i<260;i++)step();draw();
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let on=false;const io=new IntersectionObserver(e=>{const was=on;on=e[0].isIntersecting;if(on&&!was)loop()});const loop=()=>{if(!on)return;step();draw();if(++t%600===0)m=(m+1)%modes.length;requestAnimationFrame(loop)};io.observe(c)}
-}
-</script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Karla Martínez, portfolio</title><style>
+@font-face{font-family:Jost;src:url(jost-latin-ext-wght-normal.woff2);font-weight:100 900;unicode-range:U+100-24F}
+@font-face{font-family:Jost;src:url(jost-latin-wght-normal.woff2);font-weight:100 900}
+:root{--u:calc(100vw/1600)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 16px/1.45 Jost,"Century Gothic",sans-serif;color:#000;background:#fff}
+.s{position:relative;width:100%;height:calc(900*var(--u));overflow:hidden;background:#fff}
+.g{background:#efefef}.k{background:#000;color:#fff}.y{background:#ffee00}
+.a{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u));object-fit:cover}
+.t{height:auto;font-size:calc(27*var(--u))}
+.c,.cut,.logo{object-fit:contain}
+.t p{margin-top:calc(20*var(--u))}
+h1{font-size:calc(30*var(--u));font-weight:600;letter-spacing:.04em}
+h2{font-size:calc(54*var(--u));line-height:1.08;font-weight:700}
+h2.big{font-size:calc(92*var(--u))}
+h3{font-size:calc(44*var(--u));line-height:1.1;font-weight:600}
+.t .m{font-size:calc(21*var(--u));font-weight:500}
+.t .cap{font-size:calc(20*var(--u))}
+.sp{letter-spacing:.3em;font-size:calc(19*var(--u))}
+.lab{display:inline-block;background:#000;color:#fff;padding:0 .18em;font-weight:700}
+.sm{font-size:calc(26*var(--u))}
+.ce{text-align:center}.ri{text-align:right}
+a{color:inherit;text-underline-offset:.18em}
+.vid{display:block}.vid img{width:100%;height:100%;object-fit:cover;display:block}
+.vid i{position:absolute;left:50%;top:50%;width:calc(80*var(--u));height:calc(80*var(--u));margin:calc(-40*var(--u));border-radius:50%;background:#000}
+.vid i:after{content:"";position:absolute;left:40%;top:30%;border:solid transparent;border-width:calc(16*var(--u)) 0 calc(16*var(--u)) calc(26*var(--u));border-left-color:#fff}
+.me{border-radius:50%}
+.band{position:absolute;inset:0 0 auto;height:calc(560*var(--u));background:#000}
+@media print{@page{size:1600px 900px;margin:0}:root{--u:1px}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.s{break-after:page;width:1600px}.s:last-of-type{break-after:auto}}
+@media screen and (max-width:760px){:root{--u:.62px}
+.s{height:auto;display:flex;flex-wrap:wrap;gap:12px;padding:44px 20px}
+.a{position:relative;left:0;top:0;width:100%;height:auto}
+.t{font-size:18px}.t p{margin-top:14px}.t .m,.t .cap{font-size:16px}.t .sp{font-size:13px}h1{font-size:20px}h2{font-size:36px}h2.big{font-size:52px}h3{font-size:30px}.sm{display:none}
+.k:first-of-type{min-height:min(80vh,700px);align-content:center}
+.full{width:calc(100% + 40px);margin:-44px -20px}
+.t{order:-1}.cut{height:260px;order:-2}.logo{height:280px;order:-2}.ph{flex:1 1 28%;min-width:0;width:0;height:170px}
+.g .full+.t{position:absolute;left:auto;right:20px;top:auto;bottom:24px}
+#breathe{min-height:62vw}
+#amnesty img,.hf{width:calc(50% - 6px)}.hf{height:auto;aspect-ratio:1}
+.c{order:-3}.band{height:190px}.ct .c{margin:30px 0 70px;width:75%}.me{width:96px;height:96px}.ct .t{order:0;width:auto;align-self:center}}
+</style></head><body>
+<section class="s k"><img class="a c" src="img/title.png" alt="Portfolio" style="--x:300;--y:330;--w:1000;--h:171;"><div class="a t ce" style="--x:300;--y:560;--w:1000;"><h1>KARLA MARTÍNEZ</h1><p class="sp">ART AND ACTIVISM</p></div></section>
+<section class="s w" id="deuda"><img class="a " src="img/poster.jpg" alt="Concert poster: Saldar la Deuda, 22 November, with Audry Funk, Rebeca Lane and Panchita Peligro" style="--x:0;--y:0;--w:640;--h:900;object-position:50% 50%"><div class="a t " style="--x:730;--y:60;--w:790;"><h2>#SaldarLaDeuda</h2><p class="m">Oxfam Mexico with feminist collectives, Guadalajara, 2019</p><p>Jalisco had a gender violence alert in place, and the campaign demanded gender-responsive public budgets. We translated a technical policy demand into a public narrative: Mexico’s historic debt to women and girls.</p><p>A free feminist concert with Audry Funk, Rebeca Lane and Panchita Peligro took that message to the street, with more than 450 people.</p></div><a class="a vid" style="--x:730;--y:610;--w:470;--h:229" href="https://www.youtube.com/watch?v=PMT1tC6RBS8"><img src="img/v_concert.jpg" alt="Still from the concert video"><i></i></a><div class="a t " style="--x:1225;--y:768;--w:300;"><p class="cap"><b>Concert video</b><br><a href="https://www.youtube.com/watch?v=PMT1tC6RBS8">Watch on YouTube</a></p></div></section>
+<section class="s w"><img class="a full" src="img/collO.jpg" alt="Collage of the Saldar la Deuda campaign: posters, buttons, petition, concert crowd and feminist economics course" style="--x:0;--y:0;--w:1600;--h:900;"></section>
+<section class="s y" id="alerta"><img class="a " src="img/p28.jpg" alt="Protesters with a painted banner seen through the hands and frame of the campaign" style="--x:0;--y:0;--w:900;--h:900;"><div class="a t " style="--x:970;--y:70;--w:560;"><h2>#AlertaColectiva</h2><p class="m">Amnesty International, Americas office</p><p>A regional campaign on repression, protest and freedom of expression. The concept is to frame the protest: to look at action in the streets as a work of art that has left the museum.</p><p>The tone is care. “What is the point of protesting if it’s not with you?”</p></div></section>
+<section class="s w"><img class="a full" src="img/collA.jpg" alt="Collage of Amnesty campaigns: The Entire System Against Us, AlertaColectiva, Ayotzinapa and NoEsNormal" style="--x:0;--y:0;--w:1600;--h:900;"></section>
+<section class="s w" id="amnesty"><div class="a t " style="--x:90;--y:60;--w:650;"><h2>Art with Amnesty Mexico</h2><p class="m">Campaigner and Communications Coordinator, 2015 to 2017</p><p>Campaigns on enforced disappearance, with posters in the style of street paste-ups. #NoEsNormal includes illustrations by Dr. Alderete.</p><p><b>El Tendedero.</b> I organized the activation in coordination with the artist Mónica Mayer.</p><p><b>Vivan las Mujeres.</b> Logistics and coordination of an exhibition against femicide, shown at the Tacubaya metro station.</p><p><b>Music and film.</b> Small concerts with Sofar Sounds, contact with artists’ managers for Art for Amnesty, and outreach for the film Ayotzinapa 26.</p></div><img class="a " src="img/desk.jpg" alt="Illustration: a student without a face beside an empty desk" style="--x:776;--y:55;--w:390;--h:390;"><img class="a " src="img/mother.jpg" alt="Illustration: a mother holds the hand of a child" style="--x:1174;--y:55;--w:390;--h:390;"><img class="a " src="img/ink.jpg" alt="Two ink figures disappearing" style="--x:776;--y:453;--w:390;--h:390;"><img class="a " src="img/mil.jpg" alt="Poster: more than 32 thousand people missing" style="--x:1174;--y:453;--w:390;--h:390;"></section>
+<section class="s k" id="wall"><div class="a t " style="--x:110;--y:95;--w:680;"><h2 class="big">Tear Down<br>This Wall</h2><p class="m">Dresdner Sinfoniker with the support of Amnesty International Mexico, Tijuana, 3 June 2017</p><p>A free concert at the border wall in Playas de Tijuana, where musicians played the wall itself as an instrument, with percussionists from Mexico and the United States, a youth orchestra from Tijuana, Tijuana No!, Ceci Bastida and the Maya singer Sara Curruchich.</p><p class="ro">I worked on this initiative from Amnesty International Mexico.</p><p><a href="https://dresdner-sinfoniker.de/tear-down-this-wall/?lang=en">See the project on the orchestra’s site</a></p><p class="cap">Images: Dresdner Sinfoniker, © Kai Wiedenhöfer and Maria Teresa Fernandez</p></div><img class="a " src="img/wall_music.jpg" alt="A person plays a guitar next to the metal mesh of the border wall" style="--x:880;--y:0;--w:720;--h:480;"><img class="a hf" src="img/wall_poster.jpg" alt="Project image: Tear Down This Wall, border wall over train tracks" style="--x:880;--y:480;--w:420;--h:420;"><img class="a hf" src="img/wall_playas.jpg" alt="People gather at the border posts on the beach" style="--x:1300;--y:480;--w:300;--h:420;object-position:50% 50%"></section>
+<section class="s w" id="guatemala"><img class="a " src="img/guatemala.jpg" alt="Poster: a large red hand holds a cage with women inside" style="--x:0;--y:0;--w:646;--h:900;"><div class="a t " style="--x:740;--y:150;--w:720;"><h2>The Entire System<br>Against Us</h2><p class="m">Amnesty International, Guatemala, 2024</p><p>A campaign with women justice operators who face criminalization for their work. The concept is a flame: every candle lit is an act of resistance against corruption and gender-based violence.</p><p>The women helped decide how the campaign would portray them, and we reviewed the risks before publishing.</p></div></section>
+<section class="s g" id="rocket"><img class="a logo" src="img/rocket.png" alt="Logo of Rocket to the Moon Mexico" style="--x:90;--y:160;--w:600;--h:500;"><div class="a t " style="--x:780;--y:150;--w:700;"><h2>Rocket to the Moon</h2><p class="m">Freelance Production Manager / Assistant, Mexico City, 2026 to present</p><p>Rocket to the Moon is a photo and film production company with its own teams in Mexico, the United States, the United Kingdom, Brazil and Argentina, and partners in Europe, Latin America and Asia.</p><p>It represents photographers and supports other photographers and directors with their projects, from casting, locations and permits to the shoot.</p><p>As a freelancer, I have taken part in campaigns with brands such as <b>Apple, Nike, J.P. Morgan, Jumex and Hush Puppies</b>, in direct contact with clients, photographers, talent and artists.</p><p><a href="https://www.rockettothemoon.net/about">rockettothemoon.net</a></p></div></section>
+<section class="s g" id="breathe"><img class="a full" src="img/veil.jpg" alt="Dark translucent fabric moved by the wind" style="--x:0;--y:0;--w:1600;--h:900;"><div class="a t ri" style="--x:1010;--y:640;--w:480;"><p class="sp dk">FESTIVAL CONCEPT</p><h2><span class="lab">BREATHE</span></h2></div></section>
+<section class="s g"><img class="a r" src="img/night.jpg" alt="A person sits before the night sky with a small light" style="--x:880;--y:0;--w:720;--h:900;"><div class="a t " style="--x:130;--y:105;--w:620;"><h2><span class="lab">BREATHE</span></h2><p class="m">Respira. Festival concept and plan for Ciudad Juárez, with Simbiosis, 2023</p><p>Ciudad Juárez has lived through violence, disappearances, femicides and the pace of the maquilas. Migrant women, Indigenous communities and people with disabilities feel it in different ways. It is also a city that knows how to come together.</p><p><b>The concept is a pause:</b> an encounter with the senses, where people can stop, breathe and remember together.</p></div></section>
+<section class="s g"><img class="a cut" src="img/cactus.png" alt="Cactus" style="--x:170;--y:150;--w:322;--h:750;"><div class="a t " style="--x:610;--y:105;--w:860;"><h3>Connection with nature</h3><p>A smell workshop open to people with visual disabilities, plant care, and a Sensory Rally where children explore the five senses with recycled materials.</p></div><img class="a ph" src="img/plants.jpg" alt="A person smells lavender" style="--x:610.0;--y:400;--w:270.6666666666667;--h:340;"><img class="a ph" src="img/smell.jpg" alt="Seedlings in paper pots" style="--x:904.6666666666667;--y:400;--w:270.6666666666667;--h:340;"><img class="a ph" src="img/rally.jpg" alt="Two children running" style="--x:1199.3333333333335;--y:400;--w:270.6666666666667;--h:340;"><div class="a t sm" style="--x:610;--y:770;--w:860;"><span class="lab">BREATHE</span></div></section>
+<section class="s g"><img class="a cut" src="img/hand.png" alt="Open hand holding water" style="--x:30;--y:472;--w:528;--h:428;"><div class="a t " style="--x:610;--y:105;--w:860;"><h3>Sensorial experiences</h3><p>Artists from Mexico and the United Kingdom share a concert with contemporary dance and sign language interpretation. Through cymatics, sound becomes visible as patterns in water.</p></div><img class="a ph" src="img/c2.jpg" alt="A DJ plays seen from above" style="--x:610.0;--y:400;--w:270.6666666666667;--h:340;"><img class="a ph" src="img/c1.jpg" alt="A dancer in motion at sunset" style="--x:904.6666666666667;--y:400;--w:270.6666666666667;--h:340;"><img class="a ph" src="img/c3.jpg" alt="Hands raised in the audience" style="--x:1199.3333333333335;--y:400;--w:270.6666666666667;--h:340;"><div class="a t sm" style="--x:610;--y:770;--w:860;"><span class="lab">BREATHE</span></div></section>
+<section class="s g"><img class="a cut" src="img/cym.png" alt="Pattern drawn by sound in water" style="--x:50;--y:220;--w:470;--h:461;"><div class="a t " style="--x:610;--y:105;--w:860;"><h3>Awakening of consciousness</h3><p>The festival opens with a collective meditation at sunrise, followed by a cacao ceremony and a composting workshop.</p></div><img class="a ph" src="img/sunrise.jpg" alt="A group runs towards the sunrise" style="--x:610.0;--y:400;--w:270.6666666666667;--h:340;"><img class="a ph" src="img/cacao.jpg" alt="Cacao pods on the tree" style="--x:904.6666666666667;--y:400;--w:270.6666666666667;--h:340;"><img class="a ph" src="img/compost.jpg" alt="Seedlings and pots in a garden" style="--x:1199.3333333333335;--y:400;--w:270.6666666666667;--h:340;"><div class="a t sm" style="--x:610;--y:770;--w:860;"><span class="lab">BREATHE</span></div></section>
+<section class="s g"><img class="a cut" src="img/mega.png" alt="Hand holding a megaphone" style="--x:20;--y:440;--w:540;--h:381;"><div class="a t " style="--x:610;--y:105;--w:860;"><h3>Memory and solidarity</h3><p>The faces of missing people projected on the X, the city’s monument. Bicycles for migrant women, with a repair workshop, so they can move around the city with confidence.</p></div><img class="a ph" src="img/x.jpg" alt="The X monument in Ciudad Juárez lit at night" style="--x:610.0;--y:400;--w:418.0;--h:340;"><img class="a ph" src="img/bike.jpg" alt="Hands repairing a bicycle wheel" style="--x:1052.0;--y:400;--w:418.0;--h:340;"><div class="a t sm" style="--x:610;--y:770;--w:860;"><span class="lab">BREATHE</span></div></section>
+<section class="s w ct" id="contact"><div class="band"></div><img class="a c" src="img/contact.png" alt="Contact" style="--x:130;--y:230;--w:640;--h:120;"><img class="a me" src="img/me.jpg" alt="Karla Martínez" style="--x:130;--y:640;--w:150;--h:150;"><div class="a t " style="--x:330;--y:652;--w:1100;"><p><b>KARLA MARTÍNEZ</b><br>Mexico City<br><a href="mailto:karlayoselin@gmail.com">karlayoselin@gmail.com</a></p></div></section>
+</body></html>
